@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local environment files
+.env
+.venv/
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+
+# Local SQLite databases
+backend/db.sqlite3
+backend/db.sqlite3-shm
+backend/db.sqlite3-wal
+
+# Django static/media generated artifacts
+backend/staticfiles/
+backend/media/
+
+# Frontend generated artifacts
+frontend/node_modules/
+frontend/dist/
+
+# OS/editor
+.DS_Store
+
+# Backup files
+backend/backup/
+
+# docs/
+docs/
+backend/docs/
+frontend/docs/
+
+# configuration files
+.vscode/
+
+echo node_modules/ > .gitignore
+echo .env >> .gitignore
+echo .venv/ >> .gitignore
+echo backend/.env >> .gitignore
+echo frontend/.env >> .gitignore
+echo frontend/.env.local >> .gitignore
+echo frontend/.env.development >> .gitignore
+echo backend/db.sqlite3 >> .gitignore
+echo backend/db.sqlite3-shm >> .gitignore
+echo backend/db.sqlite3-wal >> .gitignore
+echo backend/staticfiles/ >> .gitignore
+echo backend/media/ >> .gitignore
+echo frontend/node_modules/ >> .gitignore
+echo frontend/dist/ >> .gitignore       

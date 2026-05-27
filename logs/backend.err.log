@@ -1,0 +1,286 @@
+'et' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+'/d' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+'et' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+'/I' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+'t' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+'not' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+^C'et' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+'/d' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+'et' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+'/I' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+'t' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+'not' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+^CWatching for file changes with StatReloader
+[2026-05-27 07:59:18,952] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[27/May/2026 07:59:33] "GET /health HTTP/1.1" 200 16
+[27/May/2026 08:00:37] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779879636835 HTTP/1.1" 200 0
+[27/May/2026 08:00:37] "OPTIONS /register/clients-basic/ HTTP/1.1" 200 0
+[27/May/2026 08:00:37] "OPTIONS /register/clients-basic/ HTTP/1.1" 200 0
+[27/May/2026 08:00:37] "OPTIONS /register/clients-basic/ HTTP/1.1" 200 0
+[27/May/2026 08:00:37] "OPTIONS /sessions/summary HTTP/1.1" 200 0
+[27/May/2026 08:00:37] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779879636839 HTTP/1.1" 200 0
+[27/May/2026 08:00:37] "OPTIONS /register/professionals/settings/ HTTP/1.1" 200 0
+[27/May/2026 08:00:37] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:00:37] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:00:37] "GET /register/professionals/settings/ HTTP/1.1" 200 461
+[27/May/2026 08:00:37] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:00:37] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779879637304 HTTP/1.1" 200 0
+[27/May/2026 08:00:37] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779879637304 HTTP/1.1" 200 0
+[27/May/2026 08:00:37] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779879636839 HTTP/1.1" 200 2
+[27/May/2026 08:00:37] "GET /sessions/summary HTTP/1.1" 200 29
+[27/May/2026 08:00:37] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779879636835 HTTP/1.1" 200 2
+[27/May/2026 08:00:37] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779879637304 HTTP/1.1" 200 2
+[27/May/2026 08:00:37] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779879637304 HTTP/1.1" 200 887
+[27/May/2026 08:00:37] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:00:37] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:01:45] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779879705010 HTTP/1.1" 200 0
+[27/May/2026 08:01:45] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779879705010 HTTP/1.1" 200 0
+[27/May/2026 08:01:45] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779879705010 HTTP/1.1" 200 887
+[27/May/2026 08:01:45] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779879705010 HTTP/1.1" 200 2
+[27/May/2026 08:01:45] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:02:45] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779879765007 HTTP/1.1" 200 0
+[27/May/2026 08:02:45] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779879765007 HTTP/1.1" 200 0
+[27/May/2026 08:02:45] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779879765007 HTTP/1.1" 200 2
+[27/May/2026 08:02:45] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779879765007 HTTP/1.1" 200 887
+[27/May/2026 08:02:45] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:03:45] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779879825002 HTTP/1.1" 200 0
+[27/May/2026 08:03:45] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779879825002 HTTP/1.1" 200 0
+[27/May/2026 08:03:45] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779879825002 HTTP/1.1" 200 887
+[27/May/2026 08:03:45] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779879825002 HTTP/1.1" 200 2
+[27/May/2026 08:03:45] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:04:45] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779879885012 HTTP/1.1" 200 0
+[27/May/2026 08:04:45] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779879885012 HTTP/1.1" 200 0
+[27/May/2026 08:04:45] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779879885012 HTTP/1.1" 200 887
+[27/May/2026 08:04:45] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779879885012 HTTP/1.1" 200 2
+[27/May/2026 08:04:45] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:05:37] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:05:45] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779879945023 HTTP/1.1" 200 0
+[27/May/2026 08:05:45] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779879945023 HTTP/1.1" 200 0
+[27/May/2026 08:05:45] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779879945023 HTTP/1.1" 200 2
+[27/May/2026 08:05:45] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779879945023 HTTP/1.1" 200 887
+[27/May/2026 08:05:45] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:08:55] "OPTIONS /token/local/ HTTP/1.1" 200 0
+[27/May/2026 08:08:55] "OPTIONS /token/local/ HTTP/1.1" 200 0
+[27/May/2026 08:08:55] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:08:55] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:08:55] "POST /token/local/ HTTP/1.1" 200 730
+[27/May/2026 08:08:55] "POST /token/local/ HTTP/1.1" 200 730
+[27/May/2026 08:08:55] "OPTIONS /register/professionals/settings/ HTTP/1.1" 200 0
+[27/May/2026 08:08:55] "GET /register/professionals/settings/ HTTP/1.1" 200 461
+[27/May/2026 08:08:55] "OPTIONS /register/clients-basic/ HTTP/1.1" 200 0
+[27/May/2026 08:08:55] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:08:55] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880158781 HTTP/1.1" 200 0
+[27/May/2026 08:08:55] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880158781 HTTP/1.1" 200 0
+[27/May/2026 08:08:55] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880158781 HTTP/1.1" 200 2
+[27/May/2026 08:08:55] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880158781 HTTP/1.1" 200 887
+[27/May/2026 08:09:55] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880218583 HTTP/1.1" 200 0
+[27/May/2026 08:09:55] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880218583 HTTP/1.1" 200 0
+[27/May/2026 08:09:55] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880218583 HTTP/1.1" 200 2
+[27/May/2026 08:09:55] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880218583 HTTP/1.1" 200 887
+[27/May/2026 08:09:55] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:10:04] "OPTIONS /register/clients/12/ HTTP/1.1" 200 0
+[27/May/2026 08:10:04] "GET /register/clients/12/ HTTP/1.1" 200 1018
+[27/May/2026 08:10:04] "OPTIONS /anamnesis/responses/?client=12 HTTP/1.1" 200 0
+[27/May/2026 08:10:04] "OPTIONS /anamnesis/fields/ HTTP/1.1" 200 0
+[27/May/2026 08:10:04] "OPTIONS /anamnesis/fields/ HTTP/1.1" 200 0
+[27/May/2026 08:10:04] "OPTIONS /anamnesis/responses/?client=12 HTTP/1.1" 200 0
+[27/May/2026 08:10:04] "GET /anamnesis/fields/ HTTP/1.1" 200 5735
+[27/May/2026 08:10:04] "GET /anamnesis/responses/?client=12 HTTP/1.1" 200 1041
+[27/May/2026 08:10:04] "GET /anamnesis/responses/?client=12 HTTP/1.1" 200 1041
+[27/May/2026 08:10:04] "GET /anamnesis/fields/ HTTP/1.1" 200 5735
+[27/May/2026 08:10:37] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:10:55] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880278584 HTTP/1.1" 200 0
+[27/May/2026 08:10:55] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880278584 HTTP/1.1" 200 0
+[27/May/2026 08:10:55] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880278584 HTTP/1.1" 200 887
+[27/May/2026 08:10:55] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880278584 HTTP/1.1" 200 2
+[27/May/2026 08:10:55] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:15:37] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:16:19] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:16:19] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:16:20] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779880603526 HTTP/1.1" 200 0
+[27/May/2026 08:16:20] "OPTIONS /sessions/summary HTTP/1.1" 200 0
+[27/May/2026 08:16:20] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779880603528 HTTP/1.1" 200 0
+[27/May/2026 08:16:20] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:16:20] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:16:20] "GET /register/professionals/settings/ HTTP/1.1" 200 461
+[27/May/2026 08:16:20] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:16:20] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779880603526 HTTP/1.1" 200 2
+[27/May/2026 08:16:20] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880603779 HTTP/1.1" 200 0
+[27/May/2026 08:16:20] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880603779 HTTP/1.1" 200 0
+[27/May/2026 08:16:20] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:16:20] "GET /sessions/summary HTTP/1.1" 200 29
+[27/May/2026 08:16:20] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880603779 HTTP/1.1" 200 887
+[27/May/2026 08:16:20] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779880603528 HTTP/1.1" 200 2
+[27/May/2026 08:16:20] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880603779 HTTP/1.1" 200 2
+[27/May/2026 08:16:20] "GET /register/clients-basic/ HTTP/1.1" 200 117324
+[27/May/2026 08:16:30] "OPTIONS /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880613412 HTTP/1.1" 200 0
+[27/May/2026 08:16:30] "GET /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880613412 HTTP/1.1" 200 2
+[27/May/2026 08:16:30] "OPTIONS /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880613648 HTTP/1.1" 200 0
+[27/May/2026 08:16:30] "GET /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880613648 HTTP/1.1" 200 2
+[27/May/2026 08:16:30] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779880613697 HTTP/1.1" 200 0
+[27/May/2026 08:16:30] "OPTIONS /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880613697 HTTP/1.1" 200 0
+[27/May/2026 08:16:30] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779880613712 HTTP/1.1" 200 0
+[27/May/2026 08:16:30] "OPTIONS /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779880613712 HTTP/1.1" 200 0
+[27/May/2026 08:16:30] "OPTIONS /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779880613710 HTTP/1.1" 200 0
+[27/May/2026 08:16:30] "OPTIONS /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880613712 HTTP/1.1" 200 0
+[27/May/2026 08:16:30] "GET /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880613697 HTTP/1.1" 200 2
+[27/May/2026 08:16:30] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779880613697 HTTP/1.1" 200 2
+[27/May/2026 08:16:30] "OPTIONS /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880613739 HTTP/1.1" 200 0
+[27/May/2026 08:16:30] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779880613712 HTTP/1.1" 200 2
+[27/May/2026 08:16:30] "GET /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779880613710 HTTP/1.1" 200 1813
+[27/May/2026 08:16:30] "GET /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779880613712 HTTP/1.1" 200 1813
+[27/May/2026 08:16:30] "GET /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880613712 HTTP/1.1" 200 2
+[27/May/2026 08:16:30] "GET /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880613739 HTTP/1.1" 200 2
+[27/May/2026 08:16:30] "OPTIONS /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880613821 HTTP/1.1" 200 0
+[27/May/2026 08:16:30] "GET /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880613821 HTTP/1.1" 200 2
+[27/May/2026 08:16:35] "OPTIONS /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880618690 HTTP/1.1" 200 0
+[27/May/2026 08:16:35] "GET /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880618690 HTTP/1.1" 200 2
+[27/May/2026 08:16:35] "OPTIONS /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880618788 HTTP/1.1" 200 0
+[27/May/2026 08:16:35] "GET /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880618788 HTTP/1.1" 200 2
+[27/May/2026 08:16:37] "GET /register/professionals/settings/ HTTP/1.1" 200 461
+[27/May/2026 08:16:55] "OPTIONS /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880638106 HTTP/1.1" 200 0
+[27/May/2026 08:16:55] "GET /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880638106 HTTP/1.1" 200 2
+[27/May/2026 08:16:55] "OPTIONS /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880638298 HTTP/1.1" 200 0
+[27/May/2026 08:16:55] "GET /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880638298 HTTP/1.1" 200 2
+[27/May/2026 08:16:55] "OPTIONS /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880638407 HTTP/1.1" 200 0
+[27/May/2026 08:16:55] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779880638407 HTTP/1.1" 200 0
+[27/May/2026 08:16:55] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779880638409 HTTP/1.1" 200 0
+[27/May/2026 08:16:55] "OPTIONS /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779880638408 HTTP/1.1" 200 0
+[27/May/2026 08:16:55] "OPTIONS /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779880638409 HTTP/1.1" 200 0
+[27/May/2026 08:16:55] "OPTIONS /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880638409 HTTP/1.1" 200 0
+[27/May/2026 08:16:55] "GET /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779880638408 HTTP/1.1" 200 1813
+[27/May/2026 08:16:55] "GET /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880638409 HTTP/1.1" 200 2
+[27/May/2026 08:16:55] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779880638407 HTTP/1.1" 200 2
+[27/May/2026 08:16:55] "OPTIONS /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880638500 HTTP/1.1" 200 0
+[27/May/2026 08:16:55] "GET /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880638407 HTTP/1.1" 200 2
+[27/May/2026 08:16:55] "GET /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779880638409 HTTP/1.1" 200 1813
+[27/May/2026 08:16:55] "OPTIONS /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880638555 HTTP/1.1" 200 0
+[27/May/2026 08:16:55] "GET /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880638500 HTTP/1.1" 200 2
+[27/May/2026 08:16:55] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779880638409 HTTP/1.1" 200 2
+[27/May/2026 08:16:55] "GET /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880638555 HTTP/1.1" 200 2
+[27/May/2026 08:17:03] "GET /sessions/summary HTTP/1.1" 200 29
+[27/May/2026 08:17:04] "OPTIONS /agenda/appointments/ HTTP/1.1" 200 0
+[27/May/2026 08:17:04] "POST /agenda/appointments/ HTTP/1.1" 201 879
+[27/May/2026 08:17:04] "OPTIONS /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880647346 HTTP/1.1" 200 0
+[27/May/2026 08:17:04] "GET /agenda/appointments/?client=191&status=pending&ordering=-end_at&limit=50&ts=1779880647346 HTTP/1.1" 200 2
+[27/May/2026 08:17:04] "OPTIONS /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880647438 HTTP/1.1" 200 0
+[27/May/2026 08:17:04] "GET /agenda/appointments/?client=191&status=scheduled&ordering=-end_at&limit=50&ts=1779880647438 HTTP/1.1" 200 881
+[27/May/2026 08:17:04] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880647646 HTTP/1.1" 200 0
+[27/May/2026 08:17:04] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880647646 HTTP/1.1" 200 0
+[27/May/2026 08:17:04] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880647646 HTTP/1.1" 200 0
+[27/May/2026 08:17:04] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880647646 HTTP/1.1" 200 0
+[27/May/2026 08:17:04] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880647646 HTTP/1.1" 200 887
+[27/May/2026 08:17:04] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880647646 HTTP/1.1" 200 881
+[27/May/2026 08:17:04] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880647646 HTTP/1.1" 200 881
+[27/May/2026 08:17:04] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880647646 HTTP/1.1" 200 887
+[27/May/2026 08:17:04] "GET /register/clients-basic/ HTTP/1.1" 200 117379
+[27/May/2026 08:17:05] "OPTIONS /agenda/appointments/?start=2026-05-27T11%3A30%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 0
+[27/May/2026 08:17:05] "GET /agenda/appointments/?start=2026-05-27T11%3A30%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 881
+[27/May/2026 08:17:20] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880663831 HTTP/1.1" 200 0
+[27/May/2026 08:17:20] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880663831 HTTP/1.1" 200 0
+[27/May/2026 08:17:20] "GET /agenda/appointments/?start=2026-05-27T11%3A30%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 881
+[27/May/2026 08:17:20] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779880663831 HTTP/1.1" 200 887
+[27/May/2026 08:17:20] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779880663831 HTTP/1.1" 200 881
+[27/May/2026 08:17:20] "GET /register/clients-basic/ HTTP/1.1" 200 117379
+[27/May/2026 08:17:46] "GET /register/professionals/settings/ HTTP/1.1" 200 461
+[27/May/2026 08:20:37] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:22:07] "OPTIONS /register/clients-basic/ HTTP/1.1" 200 0
+[27/May/2026 08:22:07] "GET /register/clients-basic/ HTTP/1.1" 200 117379
+[27/May/2026 08:22:07] "OPTIONS /agenda/appointments/?start=2026-05-27T11%3A30%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 0
+[27/May/2026 08:22:07] "GET /agenda/appointments/?start=2026-05-27T11%3A30%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 881
+[27/May/2026 08:25:37] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:26:01] "GET /register/clients-basic/ HTTP/1.1" 200 117379
+[27/May/2026 08:26:04] "OPTIONS /register/professionals/settings/ HTTP/1.1" 200 0
+[27/May/2026 08:26:04] "GET /register/professionals/settings/ HTTP/1.1" 200 461
+[27/May/2026 08:26:09] "OPTIONS /register/professionals/telegram/test-send/ HTTP/1.1" 200 0
+[2026-05-27 08:26:10,683] INFO performance: SLOW 916ms POST /register/professionals/telegram/test-send/
+[27/May/2026 08:26:10] "POST /register/professionals/telegram/test-send/ HTTP/1.1" 200 30
+[27/May/2026 08:26:49] "OPTIONS /register/clients-basic/ HTTP/1.1" 200 0
+[27/May/2026 08:26:49] "OPTIONS /register/clients-basic/ HTTP/1.1" 200 0
+[27/May/2026 08:26:49] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779881208983 HTTP/1.1" 200 0
+[27/May/2026 08:26:49] "OPTIONS /register/clients-basic/ HTTP/1.1" 200 0
+[27/May/2026 08:26:49] "OPTIONS /sessions/summary HTTP/1.1" 200 0
+[27/May/2026 08:26:49] "OPTIONS /register/professionals/settings/ HTTP/1.1" 200 0
+[27/May/2026 08:26:49] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:26:49] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779881208987 HTTP/1.1" 200 0
+[27/May/2026 08:26:49] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779881208983 HTTP/1.1" 200 881
+[27/May/2026 08:26:49] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:26:49] "GET /register/professionals/settings/ HTTP/1.1" 200 461
+[27/May/2026 08:26:49] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779881208987 HTTP/1.1" 200 881
+[27/May/2026 08:26:49] "GET /sessions/summary HTTP/1.1" 200 29
+[27/May/2026 08:26:49] "GET /register/clients-basic/ HTTP/1.1" 200 117379
+[27/May/2026 08:26:49] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779881209500 HTTP/1.1" 200 0
+[27/May/2026 08:26:49] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779881209500 HTTP/1.1" 200 0
+[27/May/2026 08:26:49] "GET /register/clients-basic/ HTTP/1.1" 200 117379
+[27/May/2026 08:26:49] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779881209500 HTTP/1.1" 200 881
+[27/May/2026 08:26:49] "GET /register/clients-basic/ HTTP/1.1" 200 117379
+[27/May/2026 08:26:49] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779881209500 HTTP/1.1" 200 887
+[27/May/2026 08:26:49] "OPTIONS /agenda/appointments/?start=2026-05-27T11%3A30%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 0
+[27/May/2026 08:26:49] "GET /agenda/appointments/?start=2026-05-27T11%3A30%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 881
+[27/May/2026 08:26:49] "GET /agenda/appointments/?start=2026-05-27T11%3A30%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 881
+[27/May/2026 08:27:49] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779881269307 HTTP/1.1" 200 0
+[27/May/2026 08:27:49] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779881269307 HTTP/1.1" 200 0
+[27/May/2026 08:27:49] "GET /agenda/appointments/?start=2026-05-27T11%3A30%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 881
+[27/May/2026 08:27:49] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779881269307 HTTP/1.1" 200 881
+[27/May/2026 08:27:49] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779881269307 HTTP/1.1" 200 887
+[27/May/2026 08:27:49] "GET /register/clients-basic/ HTTP/1.1" 200 117379
+[27/May/2026 08:28:20] "GET /register/professionals/settings/ HTTP/1.1" 200 461
+[27/May/2026 08:28:40] "PATCH /register/professionals/settings/ HTTP/1.1" 200 461
+[27/May/2026 08:28:49] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779881329292 HTTP/1.1" 200 0
+[27/May/2026 08:28:49] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779881329292 HTTP/1.1" 200 0
+[27/May/2026 08:28:49] "GET /agenda/appointments/?start=2026-05-27T11%3A30%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 881
+[27/May/2026 08:28:49] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779881329292 HTTP/1.1" 200 881
+[27/May/2026 08:28:49] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779881329292 HTTP/1.1" 200 887
+[27/May/2026 08:28:49] "GET /register/clients-basic/ HTTP/1.1" 200 117379
+[27/May/2026 08:28:51] "OPTIONS /agenda/appointments/90/ HTTP/1.1" 200 0
+[27/May/2026 08:28:51] "GET /agenda/appointments/90/ HTTP/1.1" 200 879
+[27/May/2026 08:28:51] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779881331474 HTTP/1.1" 200 0
+[27/May/2026 08:28:51] "OPTIONS /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779881331481 HTTP/1.1" 200 0
+[27/May/2026 08:28:51] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779881331474 HTTP/1.1" 200 881
+[27/May/2026 08:28:51] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779881331489 HTTP/1.1" 200 0
+[27/May/2026 08:28:51] "GET /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779881331481 HTTP/1.1" 200 2693
+[27/May/2026 08:28:51] "OPTIONS /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779881331496 HTTP/1.1" 200 0
+[27/May/2026 08:28:51] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779881331489 HTTP/1.1" 200 881
+[27/May/2026 08:28:51] "GET /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779881331496 HTTP/1.1" 200 2693
+[27/May/2026 08:28:58] "PATCH /agenda/appointments/90/ HTTP/1.1" 200 879
+[27/May/2026 08:28:59] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779881339045 HTTP/1.1" 200 0
+[27/May/2026 08:28:59] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779881339045 HTTP/1.1" 200 881
+[27/May/2026 08:28:59] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779881339259 HTTP/1.1" 200 0
+[27/May/2026 08:28:59] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779881339259 HTTP/1.1" 200 0
+[27/May/2026 08:28:59] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779881339260 HTTP/1.1" 200 0
+[27/May/2026 08:28:59] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779881339260 HTTP/1.1" 200 0
+[27/May/2026 08:28:59] "OPTIONS /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779881339283 HTTP/1.1" 200 0
+[27/May/2026 08:28:59] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779881339259 HTTP/1.1" 200 887
+[27/May/2026 08:28:59] "GET /agenda/appointments/?start=2026-05-27T11%3A30%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 881
+[27/May/2026 08:28:59] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779881339259 HTTP/1.1" 200 881
+[27/May/2026 08:28:59] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779881339260 HTTP/1.1" 200 881
+[27/May/2026 08:28:59] "GET /agenda/appointments/?start=2026-05-27T03%3A00%3A00.000Z&end=2026-05-28T03%3A00%3A00.000Z&ts=1779881339283 HTTP/1.1" 200 881
+[27/May/2026 08:28:59] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779881339260 HTTP/1.1" 200 887
+[27/May/2026 08:28:59] "OPTIONS /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779881339446 HTTP/1.1" 200 0
+[27/May/2026 08:28:59] "GET /register/clients-basic/ HTTP/1.1" 200 117379
+[27/May/2026 08:28:59] "GET /agenda/appointments/?start=2026-05-01T03%3A00%3A00.000Z&end=2026-06-01T03%3A00%3A00.000Z&client=191&ts=1779881339446 HTTP/1.1" 200 2693
+[27/May/2026 08:28:59] "OPTIONS /agenda/appointments/?start=2026-05-27T11%3A40%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 0
+[27/May/2026 08:28:59] "GET /agenda/appointments/?start=2026-05-27T11%3A40%3A00%2B00%3A00&limit=12&ordering=start_at&client=191 HTTP/1.1" 200 881
+[27/May/2026 08:29:00] "OPTIONS /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779881340286 HTTP/1.1" 200 0
+[27/May/2026 08:29:00] "OPTIONS /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779881340286 HTTP/1.1" 200 0
+[27/May/2026 08:29:00] "GET /agenda/appointments/?status=scheduled&ordering=-end_at&limit=300&ts=1779881340286 HTTP/1.1" 200 881
+[27/May/2026 08:29:00] "GET /agenda/appointments/?status=pending&ordering=-end_at&limit=300&ts=1779881340286 HTTP/1.1" 200 887
+[27/May/2026 08:29:00] "GET /register/clients-basic/ HTTP/1.1" 200 117379
+[27/May/2026 08:31:49] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:36:49] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:41:49] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:46:49] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:51:49] "GET /health/full HTTP/1.1" 200 96
+[27/May/2026 08:56:49] "GET /health/full HTTP/1.1" 200 96

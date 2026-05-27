@@ -1,0 +1,41 @@
+# Normaliza line endings: repositorio armazena LF, checkout adapta ao SO
+* text=auto
+
+# Forca LF no checkout para arquivos de codigo fonte (consistencia mac/win/linux)
+*.py        text eol=lf
+*.ts        text eol=lf
+*.tsx       text eol=lf
+*.js        text eol=lf
+*.jsx       text eol=lf
+*.css       text eol=lf
+*.json      text eol=lf
+*.md        text eol=lf
+*.txt       text eol=lf
+*.html      text eol=lf
+*.svg       text eol=lf
+*.yml       text eol=lf
+*.yaml      text eol=lf
+*.ini       text eol=lf
+*.cfg       text eol=lf
+*.toml      text eol=lf
+*.env*      text eol=lf
+
+# Scripts Windows ficam com CRLF no checkout (exigido pelo cmd.exe)
+*.bat       text eol=crlf
+*.cmd       text eol=crlf
+
+# Binarios: sem conversao
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+*.woff      binary
+*.woff2     binary
+*.ttf       binary
+*.eot       binary
+*.webp      binary
+*.pdf       binary
+*.zip       binary
+*.sqlite3   binary
+*.dump      binary
